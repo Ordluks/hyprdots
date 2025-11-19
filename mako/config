@@ -1,0 +1,20 @@
+font="Droid Sans Mono" 10
+
+width=400
+height=300
+margin=10
+outer-margin=0
+
+background-color=#0B0B0BFF
+border-color=#1A1A1AFF
+border-radius=5
+border-size=1
+padding=10
+
+default-timeout=10000
+anchor=top-center
+
+on-notify=exec mpv /usr/share/sounds/freedesktop/stereo/message.oga
+
+[desktop-entry="nm-applet"]
+invisible=1
