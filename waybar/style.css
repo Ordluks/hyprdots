@@ -14,59 +14,64 @@ window#waybar {
 .modules-right {
     background-color: #0b0b0b;
     border: 1px solid #1a1a1a;
-    border-radius: 40px;
+    /* border: 0; */
+    border-radius: 6px;
 }
 
 .modules-center,
 .modules-right {
-    padding: 5px 18px;
+    padding: 3px 18px;
 }
 
 
 /* ---------------------------------------------------
 Left */
 .modules-left {
-    padding: 5px;
-}
-
-#workspaces button.active:hover,
-#custom-appsbtn:hover {
-    background-color: #693eb3;
-    border-color: #693eb3;
-    color: #1a1a1a;
+    padding: 3px;
 }
 
 /* Workspaces */
 #workspaces button,
 #custom-appsbtn {
-    background: #141414;
-    border: 1px solid #1a1a1a;
+    background: 0;
+    border: 0;
+    border-bottom: 2px solid rgba(0, 0, 0, 0);
+    border-radius: 0;
     color: inherit;
-    border-radius: 12px;
     margin: 0 5px;
-    padding: 0 4px;
+    padding: 3px 7px 0 7px;
     box-shadow: none;
     text-shadow: none;
     font-weight: normal;
     transition: all 0.5s cubic-bezier(0.33, 1, 0.68, 1) 0s;
 }
 
-#workspaces button.active {
-    background-color: #131313;
-    border-color: #693eb3;
-    color: #693eb3;
+#workspaces button:hover {
+    border-color: currentColor;
 }
 
-#workspaces button:hover {
-    background-color: #3d3d3d;
-    border-color: #3d3d3d;
+
+#workspaces button.active {
+    border-bottom-color: #693eb3;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+#workspaces button.active:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: #693eb3;
+}
+
+#custom-appsbtn:hover {
+    color: #693eb3;
+    /* font-weight: bold; */
+    font-size: 14px;
 }
 
 /* Apps button */
 
 #custom-appsbtn {
-    border-radius: 15px;
     padding: 0 15px;
+    min-width: 40px;
 }
 
 

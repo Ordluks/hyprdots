@@ -1,6 +1,6 @@
 {
     "position": "top",
-    "margin-top": 8,
+    "margin-top": 5,
     "margin-left": 10,
     "margin-right": 10,
     "reload_style_on_change": true,
