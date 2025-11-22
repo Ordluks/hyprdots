@@ -23,6 +23,10 @@ window#waybar {
     padding: 3px 18px;
 }
 
+#window {
+    margin-left: 15px;
+    margin-right: 35px;
+}
 
 /* ---------------------------------------------------
 Left */
@@ -77,9 +81,14 @@ Left */
 
 /* ---------------------------------------------------
 Center */
+
 .modules-center .module {
     margin: 0 15px;
 }
+
+/* #window {
+    min-width: 205px;
+} */
 
 #network.speed {
     min-width: 220px;
