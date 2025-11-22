@@ -1,5 +1,7 @@
 # Ordluks's Hyprland dot-files
 
+Just my Hyprland-based desktop environment's configuration.
+
 ### Using
 
 * [Hyprland](https://github.com/hyprwm/Hyprland)
@@ -11,7 +13,9 @@
 
 ### Instalation
 
-Install all from list above. Move to this repo directory and run `install.sh`. Done.
+1) Install all things from list above.
+2) Clone this repository.
+3) Move to this repo directory and run `install.sh`.
 
 ---
-It's only provide dots. This script not installing any packages.
+It's only provide configuration files. The installation script not installing any packages. Its only create sym-links to some directories in `$HOME/.config/`
